@@ -1,0 +1,2 @@
+# AreaPerimeterCalculator-intents
+AreaPerimeterCalculator with individual intents
